@@ -1,27 +1,22 @@
 ## ✦ Привет! ✦
-Я - Кристина, и я хочу работать в Data Science. Люблю искать неочевидные закономерности и организовывать данные, а также придумывать алгоритмы для решения сложных задач и оптимизации кода. 
+Я - аналитик в области Анти-Фрода. Занимаюсь анализом активности пользователей, проверкой транзакций, расследованием подозрительных операций и выявлением потенциально рискованных действий пользователей.
 
-В августе закончила обучение в Яндекс Практикуме по специальности Data Science, где я использовала Python и PostgreSQL, проводила статистические и исследовательские анализы данных и освоила машинное обучение. Наиболее интересные учебные проекты можно посмотреть [в моем портфолио](https://github.com/Kris-Wolf/YApracticum_projects).
+Работаю с SQL (PostgreSQL, MySQL), анализирую поведение пользователей, историю операций и финансовые показатели. Интересуюсь развитием в направлениях Fraud Analytics, Payment Risk и Transaction Monitoring.
 
-В работе ценю гибкость, возможность предлагать идеи и внедрять что-то новое. Ответственна, самоорганизована, быстро адаптируюсь к меняющимся условиям.
+В GitHub публикую практические проекты по анализу данных, выявлению аномалий и оценке рисков с использованием SQL.
 
 ## ✦ Навыки ✦
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=postgres 'postgres')
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=mysql 'mysql')
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=python 'python') 
 
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=git 'git')
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=matplotlib 'matplotlib')
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=dbeaver 'DBeaver')
+![My Skills](https://go-skill-icons.vercel.app/api/icons?i=jupyter 'jupyter')
+
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=numpy 'numpy')
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=pandas 'pandas')
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=seaborn 'seaborn')
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=scikitlearn 'scikitlearn')
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=scipy 'scipy')
-
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=jupyter 'jupyter')
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=postgresql 'postgresql')
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=visualstudio 'visualstudio')
-![My Skills](https://go-skill-icons.vercel.app/api/icons?i=vscode 'vscode')
 
 ## ✦ Контакты ✦
 [![email](https://go-skill-icons.vercel.app/api/icons?i=gmail 'email')](speranskaya.kristina@mail.ru)
-[![telegram](https://go-skill-icons.vercel.app/api/icons?i=telegram 'telegram')](https://t.me/soulofseal)
+[![telegram](https://go-skill-icons.vercel.app/api/icons?i=telegram 'telegram')](https://t.me/tulenyadusha)
 [![instagram](https://go-skill-icons.vercel.app/api/icons?i=instagram 'instagram')](https://www.instagram.com/wolframe/)
