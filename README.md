@@ -9,7 +9,6 @@
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=postgres 'postgres')
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=mysql 'mysql')
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=python 'python') 
-
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=dbeaver 'DBeaver')
 ![My Skills](https://go-skill-icons.vercel.app/api/icons?i=jupyter 'jupyter')
 
